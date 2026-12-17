@@ -1,0 +1,14 @@
+.git
+.github
+.gitignore
+node_modules
+tests
+skills
+.env
+.env.*
+*.log
+*.md
+compose.yaml
+wrangler*
+cloudflare.config.ts
+buildkitd.toml
